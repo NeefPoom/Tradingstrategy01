@@ -1,6 +1,6 @@
 # Phase H Status - Frozen Forward Validation
 
-**Generated:** 2026-11-28T22:40:35.593029
+**Generated:** 2026-11-29T03:19:27.526299
 
 ## 1. Phase H start date
 2026-08-30
@@ -15,24 +15,24 @@ H1.0
 90
 
 ## 5. Observation count by asset
-- ADAUSD: 1973
+- ADAUSD: 1978
 - AUDCAD: 1411
 - AUDCHF: 1410
 - AUDJPY: 1409
 - AUDNZD: 1411
 - AUDUSD: 1411
 - AUS200: 413
-- AVAXUSD: 1973
-- BCHUSD: 1973
-- BNBUSD: 1973
+- AVAXUSD: 1978
+- BCHUSD: 1978
+- BNBUSD: 1978
 - BRENT: 1315
-- BTCUSD: 2171
+- BTCUSD: 2176
 - CADCHF: 1414
 - CADJPY: 1409
 - CHFJPY: 1409
-- DOGEUSD: 1973
-- DOTUSD: 1973
-- ETHUSD: 2171
+- DOGEUSD: 1978
+- DOTUSD: 1978
+- ETHUSD: 2176
 - EU50: 531
 - EURAUD: 1409
 - EURCAD: 1548
@@ -50,8 +50,8 @@ H1.0
 - GOLD: 1440
 - HK50: 399
 - JPN225: 371
-- LINKUSD: 1973
-- LTCUSD: 1973
+- LINKUSD: 1978
+- LTCUSD: 1978
 - NAS100: 403
 - NATGAS: 1320
 - NZDCAD: 1411
@@ -59,7 +59,7 @@ H1.0
 - NZDJPY: 1409
 - NZDUSD: 1411
 - SILVER: 1317
-- SOLUSD: 1973
+- SOLUSD: 1978
 - UK100: 531
 - US30: 403
 - US500: 439
@@ -67,10 +67,10 @@ H1.0
 - USDCHF: 1405
 - USDJPY: 1539
 - WTI: 1319
-- XRPUSD: 1973
+- XRPUSD: 1978
 
 ## 6. MR candidates / resolved
-- 1729 candidates, 0 resolved
+- 1730 candidates, 0 resolved
 
 ## 7. Runner events / resolved
 0 events, 0 resolved (Runner lifecycle starts only after a live MR position reaches TP1)
