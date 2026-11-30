@@ -1,1 +1,2 @@
-
+asset,direction,signal_time,reference_entry_price,p_mr_win,p_mr_fail,pred_mr_return_pct,risk_status,stop_status,position_size
+BCHUSD,SHORT,2026-11-30 13:00:00,208.86000061035156,0.7398143290742858,0.18144138469172588,0.9267367141002287,max 0.5% equity,MANUAL_STOP_REQUIRED,POSITION_SIZE_PENDING_STOP
